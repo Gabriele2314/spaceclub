@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Spaceclub: il tuo vuoto lo riempiamo noi</title>
+<meta name="description" content="Spaceclub è una minidiscoteca in cantina fatta da ragazzi: ascolto immersivo a 360 gradi, sala bar, privé, biliardo, biliardino e canestro.">
+<meta name="theme-color" content="#0a1028">
+<link rel="icon" href="img/icona.png">
+<link rel="apple-touch-icon" href="img/icona.png">
+<link rel="stylesheet" href="stile.css">
+</head>
+<body>
+<a class="salta" href="#contenuto">Vai al contenuto</a>
+<header class="testata">
+  <a class="marchio" href="index.html"><img src="img/aquila-piccola.webp" alt="" width="128" height="123">Space Club</a>
+  <nav aria-label="Principale">
+    <a class="voce" href="eventi.html">Eventi</a>
+    <button class="bottone" type="button" data-prenota>Prenota</button>
+  </nav>
+</header>
+
+<main id="contenuto">
+  <section class="apertura">
+    <div class="apertura-testo">
+      <h1>Il tuo <span class="vuoto" data-testo="vuoto">vuoto</span><br>lo riempiamo<br>noi</h1>
+      <p class="sottotitolo">Nessuna possibilità di annoiarsi.</p>
+      <p class="attacco">Spaceclub è progettato perfettamente per soddisfare le tue esigenze.</p>
+      <div class="azioni">
+        <button class="bottone grande" type="button" data-prenota>Prenota</button>
+        <a class="rimando" href="eventi.html">Guarda gli eventi</a>
+      </div>
+    </div>
+    <div class="aquila" aria-hidden="true">
+      <img class="aquila-vuota" src="img/aquila.webp" alt="" width="888" height="851">
+      <img class="aquila-piena" src="img/aquila.webp" alt="" width="888" height="851">
+    </div>
+  </section>
+
+  <section class="ascolto" aria-labelledby="titolo-ascolto">
+    <div>
+      <h2 id="titolo-ascolto">Ascolto immersivo a 360 gradi</h2>
+      <p>La musica ti arriva da ogni lato e tu ci sei in mezzo.</p>
+    </div>
+    <div class="cerchio" id="cerchio" aria-hidden="true"></div>
+  </section>
+
+  <section class="giochi" aria-labelledby="titolo-giochi">
+    <h2 id="titolo-giochi">Quando non balli, giochi</h2>
+    <div class="tavoli">
+      <figure class="biliardo">
+        <svg viewBox="0 0 640 330" aria-hidden="true">
+          <rect width="640" height="330" rx="26" fill="#0a1028"/>
+          <rect x="30" y="30" width="580" height="270" rx="6" fill="#dead00"/>
+          <g fill="#0a1028"><circle cx="34" cy="34" r="19"/><circle cx="320" cy="27" r="17"/><circle cx="606" cy="34" r="19"/><circle cx="34" cy="296" r="19"/><circle cx="320" cy="303" r="17"/><circle cx="606" cy="296" r="19"/></g>
+          <g stroke="#0a1028" stroke-width="3">
+            <path d="M175 46V284" opacity=".35"/>
+            <g fill="#0a1028"><circle cx="420" cy="165" r="12"/><circle cx="443" cy="152" r="12"/><circle cx="466" cy="139" r="12"/><circle cx="466" cy="191" r="12"/><circle cx="489" cy="126" r="12"/><circle cx="489" cy="178" r="12"/><circle cx="489" cy="204" r="12"/></g>
+            <g fill="#dead00"><circle cx="443" cy="178" r="12"/><circle cx="466" cy="165" r="12"/><circle cx="489" cy="152" r="12"/></g>
+            <circle cx="232" cy="190" r="12" fill="#f5f0e1"/>
+          </g>
+          <path d="M212 197 62 250" stroke="#0a1028" stroke-width="8" stroke-linecap="round"/>
+        </svg>
+        <figcaption>Biliardo</figcaption>
+      </figure>
+      <figure class="biliardino">
+        <svg viewBox="0 0 640 300" aria-hidden="true">
+          <rect y="30" width="640" height="240" rx="18" fill="#0a1028"/>
+          <rect x="26" y="54" width="588" height="192" fill="#dead00"/>
+          <g fill="none" stroke="#0a1028" stroke-width="3" opacity=".4"><path d="M320 54V246"/><circle cx="320" cy="150" r="36"/><path d="M26 100h52v100H26M614 100h-52v100h52"/></g>
+          <g id="stecche"></g>
+          <circle cx="352" cy="132" r="8" fill="#f5f0e1" stroke="#0a1028" stroke-width="3"/>
+        </svg>
+        <figcaption>Biliardino</figcaption>
+      </figure>
+      <figure class="canestro">
+        <svg viewBox="0 0 360 520" aria-hidden="true">
+          <rect x="6" y="50" width="348" height="236" rx="14" fill="#0a1028"/>
+          <rect x="122" y="142" width="116" height="92" fill="none" stroke="#dead00" stroke-width="7"/>
+          <path d="M112 262h136" stroke="#f5f0e1" stroke-width="12" stroke-linecap="round"/>
+          <path d="M118 290 142 392M242 290 218 392M150 290 210 392M210 290 150 392M180 290 142 350M180 290 218 350M118 290 180 392 242 290" fill="none" stroke="#0a1028" stroke-width="5" stroke-linejoin="round"/>
+          <g transform="translate(262 452)"><circle r="56" fill="#0a1028"/><path d="M-56 0H56M0-56V56M-40-39C-12-14-12 14-40 39M40-39C12-14 12 14 40 39" fill="none" stroke="#dead00" stroke-width="5"/></g>
+        </svg>
+        <figcaption>Canestro</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="spazi" aria-labelledby="titolo-spazi">
+    <div class="spazi-testo">
+      <h2 id="titolo-spazi">Una cantina, fatta discoteca</h2>
+      <p>Spaceclub è la minidiscoteca che dei ragazzi hanno messo su nella cantina di Manuel, apposta per invitare gli amici e divertirsi.</p>
+    </div>
+    <dl>
+      <div><dt>Grande spazio</dt><dd>Per ballare senza stare stretti.</dd></div>
+      <div><dt>Sala bar</dt><dd>Per una pausa tra un pezzo e l’altro.</dd></div>
+      <div><dt>Privé</dt><dd>L’angolo riservato.</dd></div>
+    </dl>
+  </section>
+
+  <section class="chiusura">
+    <h2>Vuoi venire?</h2>
+    <p>Lascia nome, cognome e quante possibilità hai di esserci. Poi lo staff valuterà se invitarti.</p>
+    <button class="bottone grande scuro" type="button" data-prenota>Prenota</button>
+    <img src="img/aquila-scura.webp" alt="" width="480" height="460">
+  </section>
+</main>
+
+<footer class="piede"><span>Spaceclub</span><a href="eventi.html">Eventi</a></footer>
+<script src="impostazioni.js"></script>
+<script src="sito.js"></script>
+<script src="ascolto.js"></script>
+</body>
+</html>
